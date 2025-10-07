@@ -1,0 +1,19 @@
+[tool.poetry]
+name = "knn-logreg-dnn-classification"
+version = "0.1.0"
+description = ""
+authors = ["chrisdybdahl <chrisdybdahl@gmail.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = ">=3.11,<=3.13"
+torch = "^2.8.0"
+numpy = "^2.3.3"
+pandas = "^2.3.3"
+scikit-learn = "^1.7.2"
+matplotlib = "^3.10.6"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
